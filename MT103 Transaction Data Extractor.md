@@ -141,7 +141,7 @@ It transforms raw SWIFT message blocks into structured, queryable data (JSON, XM
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-1D4ED8?style=for-the-badge&logo=swift&logoColor=white&labelColor=1E3A8A)](https://share.google/tCKVGdiD5c1oCfqwK)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-1D4ED8?style=for-the-badge&logo=swift&logoColor=white&labelColor=1E3A8A)](https://share.google/57OiqyANCAPJUSjgB)
 
 </div>
 
@@ -157,7 +157,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/tCKVGdiD5c1oCfqwK)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/57OiqyANCAPJUSjgB)
 
 <br>
 
@@ -217,7 +217,7 @@ Expected: `mt103-parser v2.x.x`
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=swift&logoColor=white&labelColor=14532D)](https://share.google/tCKVGdiD5c1oCfqwK)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=swift&logoColor=white&labelColor=14532D)](https://share.google/57OiqyANCAPJUSjgB)
 
 </div>
 
@@ -566,7 +566,7 @@ Yes — official image available.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=swift&logoColor=black&labelColor=92400E)](https://share.google/tCKVGdiD5c1oCfqwK)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=swift&logoColor=black&labelColor=92400E)](https://share.google/57OiqyANCAPJUSjgB)
 
 **⭐ Star this repository if it helped! ⭐**
 
